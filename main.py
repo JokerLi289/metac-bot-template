@@ -725,14 +725,14 @@ if __name__ == "__main__":
                 timeout=120,
                 allowed_tries=3,
             ),
-            "summarizer": "openrouter/google/gemma-4-31b-it:free",
+            "summarizer": "openrouter/nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
             "researcher": GeneralLlm(
                 model="openrouter/nvidia/nemotron-3-ultra-550b-a55b:free",
                 temperature=0.3,
                 timeout=120,
                 allowed_tries=3,
             ),
-            "parser": "openrouter/google/gemma-4-31b-it:free",
+            "parser": "openrouter/nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
         },
     )
 

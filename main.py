@@ -712,7 +712,7 @@ if __name__ == "__main__":
     # uncomment and edit to pin specific models.
     template_bot = FallTemplateBot2026(
         research_reports_per_question=1,
-        predictions_per_research_report=3,
+        predictions_per_research_report=1,
         use_research_summary_to_forecast=False,
         publish_reports_to_metaculus=publish_to_metaculus,
         folder_to_save_reports_to=None,
@@ -723,16 +723,16 @@ if __name__ == "__main__":
                 model="openrouter/nvidia/nemotron-3-ultra-550b-a55b:free",
                 temperature=0.3,
                 timeout=120,
-                allowed_tries=3,
+                allowed_tries=1,
             ),
             "summarizer": "openrouter/nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
-            "researcher": GeneralLlm(
-                model="openrouter/nvidia/nemotron-3-ultra-550b-a55b:free",
+            "researcher": "no_research",
+            "parser": GeneralLlm(
+                model="openrouter/nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
                 temperature=0.3,
                 timeout=120,
-                allowed_tries=3,
+                allowed_tries=1,
             ),
-            "parser": "openrouter/nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
         },
     )
 

@@ -720,15 +720,15 @@ if __name__ == "__main__":
         extra_metadata_in_explanation=True,
                 llms={
             "default": GeneralLlm(
-                model="openrouter/google/gemma-4-26b-a4b-it:free",
+                model="openrouter/openrouter/free",
                 temperature=0.3,
                 timeout=120,
                 allowed_tries=1,
             ),
-            "summarizer": "openrouter/google/gemma-4-26b-a4b-it:free",
+            "summarizer": "openrouter/openrouter/free",
             "researcher": "no_research",
             "parser": GeneralLlm(
-                model="openrouter/google/gemma-4-26b-a4b-it:free",
+                model="openrouter/openrouter/free",
                 temperature=0.3,
                 timeout=120,
                 allowed_tries=1,
